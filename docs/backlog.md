@@ -47,3 +47,7 @@ Da a la página un aspecto sobrio y comprueba el MVP completo en un navegador re
 | README | 1 |
 
 Lo que está fuera de alcance en `docs/vision.md` no tiene tareas aquí.
+
+## Revisión final
+
+2026-12-24 (issue #5): MVP completo y listo para producción, sin tareas pendientes. Una ampliación requiere cambiar antes el alcance en `docs/vision.md`.
