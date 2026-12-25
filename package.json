@@ -1,0 +1,10 @@
+{
+  "name": "pagina-web-de-test-de-la",
+  "version": "1.0.0",
+  "description": "Página estática de saludo para probar la Agentic Factory",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  }
+}

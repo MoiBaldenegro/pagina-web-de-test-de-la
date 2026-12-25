@@ -12,3 +12,7 @@ Agrega entradas cortas y fechadas; no borres las de otros salvo que ya no sean c
 ## Backlog
 
 - 2026-12-24: el MVP son solo 2 tareas (`docs/backlog.md`). Al terminar una, actualizar ahí su estado; no fragmentarlas más.
+
+## Verificación en navegador
+
+- 2026-12-24: para probar la interfaz sin dependencias funciona un `.mjs` temporal que lanza Chrome con `--headless=new --remote-debugging-port=0` y un `--user-data-dir` propio, lee el puerto en `DevToolsActivePort` y usa CDP con el `WebSocket` incluido en Node. Ponerlo en `.factory/outbox/` (ignorada por git), cerrar Chrome en un `finally` y borrarlo al terminar.

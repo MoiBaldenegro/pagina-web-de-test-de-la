@@ -1,7 +1,7 @@
 # Arquitectura
 
 Página estática de saludo definida en `docs/vision.md`: HTML, CSS y JavaScript sin dependencias ni compilación.
-Este documento describe el diseño acordado; el código se construye con las tareas de `docs/backlog.md`.
+Las tareas y su estado están en `docs/backlog.md`.
 
 ## Estructura de archivos
 
@@ -69,8 +69,6 @@ if (typeof module !== "undefined") {
 `createGreeting` es la única variable global del proyecto.
 
 ## Correr y probar
-
-Disponible cuando se complete la tarea 1 del backlog:
 
 - **Abrir la página:** doble clic en `index.html`. No necesita servidor.
 - **Pruebas:** `node --test` (o `npm test`) en la raíz. Requiere solo Node.js, sin `npm install`.
