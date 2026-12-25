@@ -16,3 +16,8 @@ Agrega entradas cortas y fechadas; no borres las de otros salvo que ya no sean c
 ## Verificación en navegador
 
 - 2026-12-24: para probar la interfaz sin dependencias funciona un `.mjs` temporal que lanza Chrome con `--headless=new --remote-debugging-port=0` y un `--user-data-dir` propio, lee el puerto en `DevToolsActivePort` y usa CDP con el `WebSocket` incluido en Node. Ponerlo en `.factory/outbox/` (ignorada por git), cerrar Chrome en un `finally` y borrarlo al terminar.
+
+## Estado y estilos
+
+- 2026-12-24: el MVP está completo y verificado: todo el alcance de `docs/vision.md` está marcado. Publicar en internet está fuera de alcance; requiere una decisión de la persona dueña.
+- 2026-12-24: los colores son variables en `:root` de `styles.css` y cumplen contraste de 4.5:1; si se cambian, volver a medirlo. `overflow-wrap: anywhere` en `#greeting` evita el scroll horizontal con nombres largos: no quitarlo.

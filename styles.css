@@ -1,11 +1,121 @@
+:root {
+  --background: #f5f6f8;
+  --surface: #ffffff;
+  --text: #1f2933;
+  --text-muted: #4b5563;
+  --border: #6b7280;
+  --accent: #1d4ed8;
+  --accent-dark: #1e3a8a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  padding: 1rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: var(--background);
+  color: var(--text);
   font-family: system-ui, sans-serif;
   line-height: 1.5;
 }
 
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  color: var(--text-muted);
+}
+
+main {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border-radius: 0.5rem;
+}
+
+main > p:first-child {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+}
+
 input,
 button {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.375rem;
   font: inherit;
+}
+
+input {
+  background: var(--surface);
+  color: var(--text);
+}
+
+button {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 2px;
+}
+
+/* El alto mínimo reserva una línea para que la página no salte al saludar. */
+#greeting {
+  min-height: 1.5em;
+  margin: 1.25rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  /* Parte los nombres largos sin espacios para evitar el scroll horizontal. */
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 40rem) {
+  body {
+    padding-block: 4rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  form {
+    grid-template-columns: 1fr auto;
+  }
+
+  label {
+    grid-column: 1 / -1;
+  }
 }

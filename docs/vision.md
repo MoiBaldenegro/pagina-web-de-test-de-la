@@ -15,15 +15,15 @@ Hace falta un proyecto pequeño y real para comprobar que la Agentic Factory lle
 
 Una sola página web estática, en español:
 
-- [ ] Al abrir `index.html` se ve un encabezado con un saludo y el texto "Página de test de la fábrica".
-- [ ] Un párrafo corto explica que la página fue construida por la Agentic Factory como prueba.
-- [ ] Un campo de nombre y un botón "Saludar" muestran "¡Hola, {nombre}!" sin recargar la página.
-- [ ] Con el nombre vacío o solo con espacios se muestra un saludo genérico: "¡Hola!".
-- [ ] El nombre se muestra siempre como texto: escribir HTML no lo ejecuta ni lo interpreta.
-- [ ] Se usa bien en móvil (360 px, sin scroll horizontal) y en escritorio.
-- [ ] Es accesible en lo básico: `lang="es"`, campo con etiqueta, uso completo con teclado y resultado anunciado a lectores de pantalla.
-- [ ] Hay pruebas automáticas de la lógica del saludo, ejecutables con un comando.
-- [ ] El README explica cómo abrir la página y correr las pruebas.
+- [x] Al abrir `index.html` se ve un encabezado con un saludo y el texto "Página de test de la fábrica".
+- [x] Un párrafo corto explica que la página fue construida por la Agentic Factory como prueba.
+- [x] Un campo de nombre y un botón "Saludar" muestran "¡Hola, {nombre}!" sin recargar la página.
+- [x] Con el nombre vacío o solo con espacios se muestra un saludo genérico: "¡Hola!".
+- [x] El nombre se muestra siempre como texto: escribir HTML no lo ejecuta ni lo interpreta.
+- [x] Se usa bien en móvil (360 px, sin scroll horizontal) y en escritorio.
+- [x] Es accesible en lo básico: `lang="es"`, campo con etiqueta, uso completo con teclado y resultado anunciado a lectores de pantalla.
+- [x] Hay pruebas automáticas de la lógica del saludo, ejecutables con un comando.
+- [x] El README explica cómo abrir la página y correr las pruebas.
 
 ## Fuera de alcance
 

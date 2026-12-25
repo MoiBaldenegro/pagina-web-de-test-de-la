@@ -5,7 +5,7 @@ Dos tareas, en orden. Cubren todo el alcance de `docs/vision.md`; el diseño est
 | Orden | Tarea | Prioridad | Depende de | Estado |
 | --- | --- | --- | --- | --- |
 | 1 | Página de saludo funcional con pruebas y README | p0 | — | Hecha |
-| 2 | Diseño adaptable, accesibilidad y verificación final | p1 | 1 | Pendiente |
+| 2 | Diseño adaptable, accesibilidad y verificación final | p1 | 1 | Hecha |
 
 ## 1. Página de saludo funcional con pruebas y README
 
@@ -24,13 +24,13 @@ Deja el proyecto ejecutable de principio a fin, con estilos mínimos.
 
 Da a la página un aspecto sobrio y comprueba el MVP completo en un navegador real.
 
-- [ ] A 360 px de ancho no hay scroll horizontal (`scrollWidth <= clientWidth` en el elemento raíz), tampoco al saludar a un nombre de 200 caracteres sin espacios.
-- [ ] A 1280 px el contenido tiene un ancho máximo legible y está centrado.
-- [ ] Con solo el teclado se llega al campo y al botón, el foco es visible en ambos y se puede obtener el saludo.
-- [ ] El contraste del texto con su fondo es de al menos 4.5:1.
-- [ ] Al abrir con `file://` y saludar, no hay errores en consola ni peticiones a otros servidores.
-- [ ] `node --test` sigue pasando y no se agregan dependencias.
-- [ ] Se comprueba cada punto del alcance de `docs/vision.md` y se marca como hecho solo si se cumple.
+- [x] A 360 px de ancho no hay scroll horizontal (`scrollWidth <= clientWidth` en el elemento raíz), tampoco al saludar a un nombre de 200 caracteres sin espacios.
+- [x] A 1280 px el contenido tiene un ancho máximo legible y está centrado.
+- [x] Con solo el teclado se llega al campo y al botón, el foco es visible en ambos y se puede obtener el saludo.
+- [x] El contraste del texto con su fondo es de al menos 4.5:1.
+- [x] Al abrir con `file://` y saludar, no hay errores en consola ni peticiones a otros servidores.
+- [x] `node --test` sigue pasando y no se agregan dependencias.
+- [x] Se comprueba cada punto del alcance de `docs/vision.md` y se marca como hecho solo si se cumple.
 
 ## Cobertura del alcance
 
