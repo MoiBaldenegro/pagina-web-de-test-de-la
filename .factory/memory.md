@@ -7,3 +7,8 @@ Agrega entradas cortas y fechadas; no borres las de otros salvo que ya no sean c
 
 - 2026-12-24: la definición del producto está en `docs/vision.md`: una página estática de saludo para probar la fábrica. Mantenerla pequeña.
 - 2026-12-24: HTML/CSS/JS sin framework ni dependencias; pruebas con `node --test`. Debe abrir con `file://`, así que no usar `<script type="module">`.
+- 2026-12-24: la lógica va en `js/greeting.js` (script clásico con export condicional para Node) y el DOM en `js/app.js`. Detalle y motivos en `docs/architecture.md`.
+
+## Backlog
+
+- 2026-12-24: el MVP son solo 2 tareas (`docs/backlog.md`). Al terminar una, actualizar ahí su estado; no fragmentarlas más.
